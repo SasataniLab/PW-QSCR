@@ -1,6 +1,7 @@
 # Patched-wall quasistatic cavity resonator analysis
 
 Patched-Wall Quasistatic Cavity Resonators for 3-D Wireless Power Transfer
+
 Corresponding author: Takuya Sasatani ([@t-sasatani](https://github.com/t-sasatani))
 
 ## Setup
