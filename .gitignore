@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebook outputs
+notebooks/figures/
+notebooks/log/
+
+# Uncompressed H-field CSVs (reassembled from .gz chunks by assets/reassemble.sh)
+assets/geometry_sweep/hfield.csv
+assets/capacitor_sweep/hfield.csv
+
+# Claude Code
+.claude/
+
+# Misc
+no_git/
