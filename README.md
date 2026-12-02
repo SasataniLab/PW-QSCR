@@ -19,11 +19,18 @@ GitHub's file size limits. The reassembly script creates the uncompressed
 
 Run `notebooks/geometry_sweep.ipynb` top to bottom. Figures are saved to `notebooks/figures/`.
 
+## Revised manuscript
+
+Models, data, and code for the revised manuscript and its Supplementary Information are described in
+[`revision/README.md`](revision/README.md).
+
 ## Repository structure
 
 ```
 src/pw_qscr_analysis/       # Python package (loaders, classification, CMT)
-notebooks/                   # Jupyter notebook producing all paper figures
+notebooks/                   # Jupyter notebook producing the figures of the original submission
+revision/                    # Analysis, source data, and figures of the revised manuscript
+models/                      # COMSOL models (eigenmode and two-port)
 assets/
 ├── geometry_sweep/
 │   ├── eigenvalues.csv          # Eigenvalue data (p_ctr × p_cor sweep)
@@ -33,5 +40,6 @@ assets/
 │   └── hfield.csv.gz.*         # H-field normH data (compressed, split)
 └── touchstone/
     ├── {SH,PI}_{diag,hor}_z0_r*.s2p  # 2-port S-parameters
-    └── input/{SH,PI}_input.s2p       # Input impedance (Z11)
+    ├── input/{SH,PI}_input.s2p       # Input impedance (Z11)
+    └── revision/                     # 2-port S-parameters added in the revision
 ```
