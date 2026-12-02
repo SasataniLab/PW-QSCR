@@ -18,9 +18,11 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Notebook outputs
+# Notebook and script outputs
 notebooks/figures/
 notebooks/log/
+revision/figures/
+cache/
 
 # Uncompressed H-field CSVs (reassembled from .gz chunks by assets/reassemble.sh)
 assets/geometry_sweep/hfield.csv

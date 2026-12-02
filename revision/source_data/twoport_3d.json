@@ -1,0 +1,1183 @@
+[
+ {
+  "tag": "min01",
+  "group": "min",
+  "position_m": [
+   1.5,
+   0.1,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.0016081215209523814,
+    -0.0004245935079335131,
+    0.9999986168318068
+   ],
+   "cmt": 48.13617611805919,
+   "two_port": 47.26731591215495,
+   "cmt_with_drive_coil": 47.68495908998573,
+   "touchstone": "revision/SH_min01.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.06479764527869453,
+    0.9978984220558558,
+    -6.651894315873427e-05
+   ],
+   "cmt": 48.115185727753634,
+   "two_port": 46.69879781904404,
+   "cmt_with_drive_coil": 47.15929732442808,
+   "touchstone": "revision/PI_min01.s2p"
+  },
+  "dual_cmt": 48.13617611805919,
+  "dual_two_port": 47.26731591215495
+ },
+ {
+  "tag": "min02",
+  "group": "min",
+  "position_m": [
+   1.4,
+   0.5,
+   0.1
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.07040800175008673,
+    -0.025454104475879067,
+    0.9971934626013605
+   ],
+   "cmt": 49.26547631647182,
+   "two_port": 47.909720011633475,
+   "cmt_with_drive_coil": 48.790054122095086,
+   "touchstone": "revision/SH_min02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.3349828205292194,
+    0.9421864519240294,
+    -0.008437995087539084
+   ],
+   "cmt": 49.43415702300042,
+   "two_port": 48.22011023526069,
+   "cmt_with_drive_coil": 48.41883520721653,
+   "touchstone": "revision/PI_min02.s2p"
+  },
+  "dual_cmt": 49.43415702300042,
+  "dual_two_port": 48.22011023526069
+ },
+ {
+  "tag": "min03",
+  "group": "min",
+  "position_m": [
+   1.6,
+   0.0,
+   0.4
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.30380759613177416,
+    -0.005364419902230048,
+    0.9527183043962919
+   ],
+   "cmt": 49.076120014123774,
+   "two_port": 47.78096614821755,
+   "cmt_with_drive_coil": 48.60484056637142,
+   "touchstone": "revision/SH_min03.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.0012343468534498747,
+    0.9999973751190603,
+    0.0019303219511075686
+   ],
+   "cmt": 49.5096864136839,
+   "two_port": 48.042217219151254,
+   "cmt_with_drive_coil": 48.490858696053806,
+   "touchstone": "revision/PI_min03.s2p"
+  },
+  "dual_cmt": 49.5096864136839,
+  "dual_two_port": 48.042217219151254
+ },
+ {
+  "tag": "min04",
+  "group": "min",
+  "position_m": [
+   1.1,
+   0.9,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.001034133306990814,
+    -0.0006511351706869829,
+    0.9999992532953675
+   ],
+   "cmt": 50.40655900256269,
+   "two_port": 49.50269010783694,
+   "cmt_with_drive_coil": 49.90542309254119,
+   "touchstone": "revision/SH_min04.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.635228865787455,
+    0.7723237237342504,
+    0.0005948341326556376
+   ],
+   "cmt": 49.720022963537794,
+   "two_port": 48.57160660114111,
+   "cmt_with_drive_coil": 48.69137167159271,
+   "touchstone": "revision/PI_min04.s2p"
+  },
+  "dual_cmt": 50.40655900256269,
+  "dual_two_port": 49.50269010783694
+ },
+ {
+  "tag": "min05",
+  "group": "min",
+  "position_m": [
+   1.5,
+   0.5,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.38052596751003137,
+    -0.12077272091564092,
+    0.9168500084164188
+   ],
+   "cmt": 51.479844846420654,
+   "two_port": 50.62384050784844,
+   "cmt_with_drive_coil": 50.95329476754936,
+   "touchstone": "revision/SH_min05.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.32890965134474476,
+    0.9432261248077215,
+    -0.046291670227887105
+   ],
+   "cmt": 51.46472928404423,
+   "two_port": 50.222390943151915,
+   "cmt_with_drive_coil": 50.35104612461251,
+   "touchstone": "revision/PI_min05.s2p"
+  },
+  "dual_cmt": 51.479844846420654,
+  "dual_two_port": 50.62384050784844
+ },
+ {
+  "tag": "min06",
+  "group": "min",
+  "position_m": [
+   1.8,
+   0.0,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.8554476343985943,
+    -0.003281236141867997,
+    -0.5178789224241805
+   ],
+   "cmt": 49.84502458128902,
+   "two_port": 47.68313583469105,
+   "cmt_with_drive_coil": 49.35670549266858,
+   "touchstone": "revision/SH_min06.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    -0.0013965174912583041,
+    0.9999990196243332,
+    0.00010241713276192883
+   ],
+   "cmt": 52.14481893126137,
+   "two_port": 50.701241895602436,
+   "cmt_with_drive_coil": 50.9961896822101,
+   "touchstone": "revision/PI_min06.s2p"
+  },
+  "dual_cmt": 52.14481893126137,
+  "dual_two_port": 50.701241895602436
+ },
+ {
+  "tag": "cross01",
+  "group": "cross",
+  "position_m": [
+   1.4,
+   0.8,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.3634230892081174,
+    -0.19098713104867568,
+    0.9118374712656991
+   ],
+   "cmt": 51.51015297146463,
+   "two_port": 50.70867539840687,
+   "cmt_with_drive_coil": 50.982867180794614,
+   "touchstone": "revision/SH_cross01.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.5057386833808714,
+    0.8607005140129319,
+    -0.05850648946960925
+   ],
+   "cmt": 54.80616927765656,
+   "two_port": 53.23803824978035,
+   "cmt_with_drive_coil": 53.51009566063002,
+   "touchstone": "revision/PI_cross01.s2p"
+  },
+  "dual_cmt": 54.80616927765656,
+  "dual_two_port": 53.23803824978035
+ },
+ {
+  "tag": "cross02",
+  "group": "cross",
+  "position_m": [
+   1.1,
+   1.1,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.25642461332821315,
+    -0.260397491266455,
+    0.9308273546805619
+   ],
+   "cmt": 54.28478384752822,
+   "two_port": 53.43617301045016,
+   "cmt_with_drive_coil": 53.68560633478341,
+   "touchstone": "revision/SH_cross02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.7042966433334352,
+    0.705936338464165,
+    -0.07496748778679843
+   ],
+   "cmt": 54.98875609613432,
+   "two_port": 53.55331057641788,
+   "cmt_with_drive_coil": 53.68189866510262,
+   "touchstone": "revision/PI_cross02.s2p"
+  },
+  "dual_cmt": 54.98875609613432,
+  "dual_two_port": 53.55331057641788
+ },
+ {
+  "tag": "cross03",
+  "group": "cross",
+  "position_m": [
+   1.8,
+   0.3,
+   1.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.9285855359119155,
+    0.17588449020795324,
+    -0.32679282213578287
+   ],
+   "cmt": 49.807026181882776,
+   "two_port": 47.38777944370889,
+   "cmt_with_drive_coil": 49.31956286967247,
+   "touchstone": "revision/SH_cross03.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.19239089024268038,
+    0.9812179285030969,
+    -0.014040019078366063
+   ],
+   "cmt": 54.18703832774242,
+   "two_port": 52.53166861011257,
+   "cmt_with_drive_coil": 52.92686722140263,
+   "touchstone": "revision/PI_cross03.s2p"
+  },
+  "dual_cmt": 54.18703832774242,
+  "dual_two_port": 52.53166861011257
+ },
+ {
+  "tag": "cross04",
+  "group": "cross",
+  "position_m": [
+   1.6,
+   0.7,
+   1.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.8701630234747569,
+    0.3394744924718894,
+    -0.3571741613530051
+   ],
+   "cmt": 57.86440860052399,
+   "two_port": 55.9226888641144,
+   "cmt_with_drive_coil": 57.157314473109444,
+   "touchstone": "revision/SH_cross04.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.4792492818929777,
+    0.8763442002358802,
+    -0.04838355627690935
+   ],
+   "cmt": 58.97462448838922,
+   "two_port": 57.21625223967079,
+   "cmt_with_drive_coil": 57.40784190687058,
+   "touchstone": "revision/PI_cross04.s2p"
+  },
+  "dual_cmt": 58.97462448838922,
+  "dual_two_port": 57.21625223967079
+ },
+ {
+  "tag": "cross05",
+  "group": "cross",
+  "position_m": [
+   1.3,
+   1.3,
+   1.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.4277334033796618,
+    -0.4072751775402141,
+    0.8069517119337679
+   ],
+   "cmt": 70.40590305383883,
+   "two_port": 69.20053949924493,
+   "cmt_with_drive_coil": 69.10742300721027,
+   "touchstone": "revision/SH_cross05.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.7070991307572663,
+    0.7071139447878125,
+    0.0008296800207786689
+   ],
+   "cmt": 68.55340888918143,
+   "two_port": 66.12534251342875,
+   "cmt_with_drive_coil": 66.10052446678164,
+   "touchstone": "revision/PI_cross05.s2p"
+  },
+  "dual_cmt": 70.40590305383883,
+  "dual_two_port": 69.20053949924493
+ },
+ {
+  "tag": "grid01",
+  "group": "grid",
+  "position_m": [
+   0.0,
+   0.0,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -1.758909574595544e-05,
+    -2.5686050686849474e-05,
+    0.9999999995154252
+   ],
+   "cmt": 61.37981007660201,
+   "two_port": 60.308428944373404,
+   "cmt_with_drive_coil": 60.546122267164236,
+   "touchstone": "revision/SH_grid01.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.25840355636305795,
+    0.8666231112781609,
+    -0.4268395308045923
+   ],
+   "cmt": 0.0007431418045803407
+  },
+  "dual_cmt": 61.37981007660201,
+  "dual_two_port": 60.308428944373404
+ },
+ {
+  "tag": "grid02",
+  "group": "grid",
+  "position_m": [
+   0.0,
+   0.0,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.0010998391674884873,
+    -0.0020532536592525086,
+    0.9999972872479286
+   ],
+   "cmt": 62.235392854351716,
+   "two_port": 60.933505475760775,
+   "cmt_with_drive_coil": 61.36719813664787,
+   "touchstone": "revision/SH_grid02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.8671817348187506,
+    -0.4301500555551009,
+    0.2509318005010247
+   ],
+   "cmt": 0.0004226646831337406
+  },
+  "dual_cmt": 62.235392854351716,
+  "dual_two_port": 60.933505475760775
+ },
+ {
+  "tag": "grid03",
+  "group": "grid",
+  "position_m": [
+   1.0,
+   0.0,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.1319992346391484,
+    -0.001122499092590556,
+    0.9912491826228492
+   ],
+   "cmt": 60.360806665562116,
+   "two_port": 59.508687427677984,
+   "cmt_with_drive_coil": 59.56621795664301,
+   "touchstone": "revision/SH_grid03.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    -0.0018063011784264073,
+    0.9999954083242186,
+    -0.002433229650563449
+   ],
+   "cmt": 31.287409932738264,
+   "two_port": 30.46919863402308,
+   "cmt_with_drive_coil": 30.86676399949707,
+   "touchstone": "revision/PI_grid03.s2p"
+  },
+  "dual_cmt": 60.360806665562116,
+  "dual_two_port": 59.508687427677984
+ },
+ {
+  "tag": "grid04",
+  "group": "grid",
+  "position_m": [
+   1.0,
+   0.0,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.0961251936392301,
+    -0.0002614921749662754,
+    0.9953692173106734
+   ],
+   "cmt": 66.80114763402393,
+   "two_port": 65.53324564241338,
+   "cmt_with_drive_coil": 65.71831899047292,
+   "touchstone": "revision/SH_grid04.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    6.041973665202932e-05,
+    0.9999995233223312,
+    0.0009745278681774206
+   ],
+   "cmt": 23.225359807478775,
+   "two_port": 22.533319523518717,
+   "cmt_with_drive_coil": 22.96227918381707,
+   "touchstone": "revision/PI_grid04.s2p"
+  },
+  "dual_cmt": 66.80114763402393,
+  "dual_two_port": 65.53324564241338
+ },
+ {
+  "tag": "grid05",
+  "group": "grid",
+  "position_m": [
+   1.0,
+   1.0,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.26564363146662534,
+    -0.27201327380160495,
+    0.9249012055008671
+   ],
+   "cmt": 70.32896793075038,
+   "two_port": 69.16701541904932,
+   "cmt_with_drive_coil": 69.0356193555615,
+   "touchstone": "revision/SH_grid05.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.6501311934948784,
+    0.6549849248705061,
+    -0.38512878292501374
+   ],
+   "cmt": 55.57705038441409,
+   "two_port": 54.517335172905575,
+   "cmt_with_drive_coil": 54.23482380730624,
+   "touchstone": "revision/PI_grid05.s2p"
+  },
+  "dual_cmt": 70.32896793075038,
+  "dual_two_port": 69.16701541904932
+ },
+ {
+  "tag": "grid06",
+  "group": "grid",
+  "position_m": [
+   1.6,
+   0.8,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.0018310363726453775,
+    -0.0024903413340609517,
+    0.9999952227415098
+   ],
+   "cmt": 39.76124265752772,
+   "two_port": 38.96123668307575,
+   "cmt_with_drive_coil": 39.45753778507515,
+   "touchstone": "revision/SH_grid06.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.4124328013452515,
+    0.9109877043899084,
+    0.0007660449812410586
+   ],
+   "cmt": 57.56487654019542,
+   "two_port": 55.65680386482772,
+   "cmt_with_drive_coil": 56.09569128660724,
+   "touchstone": "revision/PI_grid06.s2p"
+  },
+  "dual_cmt": 57.56487654019542,
+  "dual_two_port": 55.65680386482772
+ },
+ {
+  "tag": "grid07",
+  "group": "grid",
+  "position_m": [
+   1.6,
+   0.8,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.4373875433800541,
+    -0.21798464890780772,
+    0.8724533395755334
+   ],
+   "cmt": 44.64602954661535,
+   "two_port": 44.06118250889613,
+   "cmt_with_drive_coil": 44.26258685722077,
+   "touchstone": "revision/SH_grid07.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.4330434873715224,
+    0.9009958208288165,
+    -0.02607429565908297
+   ],
+   "cmt": 57.97330086805007,
+   "two_port": 56.29775426688192,
+   "cmt_with_drive_coil": 56.47651799527482,
+   "touchstone": "revision/PI_grid07.s2p"
+  },
+  "dual_cmt": 57.97330086805007,
+  "dual_two_port": 56.29775426688192
+ },
+ {
+  "tag": "grid08",
+  "group": "grid",
+  "position_m": [
+   2.0,
+   0.0,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.41854478545123547,
+    -0.00246031489064246,
+    0.9081928261235156
+   ],
+   "cmt": 34.08766622989521,
+   "two_port": 33.28008853343382,
+   "cmt_with_drive_coil": 33.85902879699574,
+   "touchstone": "revision/SH_grid08.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    -0.006995596122364619,
+    0.999974316324203,
+    0.0015583089665316
+   ],
+   "cmt": 55.78225620887534,
+   "two_port": 54.124434924423745,
+   "cmt_with_drive_coil": 54.427464002746675,
+   "touchstone": "revision/PI_grid08.s2p"
+  },
+  "dual_cmt": 55.78225620887534,
+  "dual_two_port": 54.124434924423745
+ },
+ {
+  "tag": "grid09",
+  "group": "grid",
+  "position_m": [
+   2.0,
+   0.0,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.8589506411408452,
+    -0.006456796948386895,
+    -0.5120176811955798
+   ],
+   "cmt": 33.22163374294804,
+   "two_port": 31.33241698403882,
+   "cmt_with_drive_coil": 33.00307281194142,
+   "touchstone": "revision/SH_grid09.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.0019197382472077643,
+    0.9999981413520245,
+    -0.00017859887569717176
+   ],
+   "cmt": 55.558916418002504,
+   "two_port": 53.831931275980196,
+   "cmt_with_drive_coil": 54.2177945168155,
+   "touchstone": "revision/PI_grid09.s2p"
+  },
+  "dual_cmt": 55.558916418002504,
+  "dual_two_port": 53.831931275980196
+ },
+ {
+  "tag": "grid10",
+  "group": "grid",
+  "position_m": [
+   2.0,
+   2.0,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.6990077915166124,
+    0.6949820138881208,
+    0.16848770807118235
+   ],
+   "cmt": 9.714518384771988,
+   "two_port": 9.671132737377205,
+   "cmt_with_drive_coil": 9.675458173306474,
+   "touchstone": "revision/SH_grid10.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.6951207289567631,
+    0.6950467881935714,
+    0.18362226007872537
+   ],
+   "cmt": 65.73314929612812,
+   "two_port": 63.88149949077261,
+   "cmt_with_drive_coil": 63.589524257193865,
+   "touchstone": "revision/PI_grid10.s2p"
+  },
+  "dual_cmt": 65.73314929612812,
+  "dual_two_port": 63.88149949077261
+ },
+ {
+  "tag": "grid11",
+  "group": "grid",
+  "position_m": [
+   2.0,
+   2.0,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.5466863537013612,
+    0.5539854371798051,
+    0.6278806941365616
+   ],
+   "cmt": 32.284169196385534,
+   "two_port": 32.19291595323887,
+   "cmt_with_drive_coil": 32.07614785309972,
+   "touchstone": "revision/SH_grid11.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.6244081509056387,
+    0.625330658464074,
+    0.46805558288251276
+   ],
+   "cmt": 69.21052628013368,
+   "two_port": 66.85025674616608,
+   "cmt_with_drive_coil": 66.67824481802482,
+   "touchstone": "revision/PI_grid11.s2p"
+  },
+  "dual_cmt": 69.21052628013368,
+  "dual_two_port": 66.85025674616608
+ },
+ {
+  "tag": "grid12",
+  "group": "grid",
+  "position_m": [
+   2.2,
+   1.1,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.00036978348580808256,
+    -0.00791250592791046,
+    0.9999686272629329
+   ],
+   "cmt": 15.970254964488086,
+   "two_port": 15.516816967644068,
+   "cmt_with_drive_coil": 15.897372917287548,
+   "touchstone": "revision/SH_grid12.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.24399971706375503,
+    0.9697752733245479,
+    -0.00023941826505439738
+   ],
+   "cmt": 68.62050922764736,
+   "two_port": 65.97788383267832,
+   "cmt_with_drive_coil": 66.15965374189035,
+   "touchstone": "revision/PI_grid12.s2p"
+  },
+  "dual_cmt": 68.62050922764736,
+  "dual_two_port": 65.97788383267832
+ },
+ {
+  "tag": "grid13",
+  "group": "grid",
+  "position_m": [
+   2.2,
+   1.1,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.3748720811861033,
+    -0.5725920127418584,
+    0.7291154296072927
+   ],
+   "cmt": 18.69449353353491,
+   "two_port": 17.74375203117195,
+   "cmt_with_drive_coil": 18.604278057027972,
+   "touchstone": "revision/SH_grid13.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.24174976779279644,
+    0.9694564748896056,
+    0.04136656943412153
+   ],
+   "cmt": 69.40938420792838,
+   "two_port": 66.67970602584225,
+   "cmt_with_drive_coil": 66.85247714678692,
+   "touchstone": "revision/PI_grid13.s2p"
+  },
+  "dual_cmt": 69.40938420792838,
+  "dual_two_port": 66.67970602584225
+ },
+ {
+  "tag": "grid14",
+  "group": "grid",
+  "position_m": [
+   2.2,
+   1.1,
+   0.9
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.5549286693642795,
+    0.7904030281602313,
+    -0.2594556320312331
+   ],
+   "cmt": 24.26287872245359,
+   "two_port": 22.826233183301852,
+   "cmt_with_drive_coil": 24.131386159094976,
+   "touchstone": "revision/SH_grid14.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.2390020679988774,
+    0.9702618177597007,
+    0.03834079406978707
+   ],
+   "cmt": 71.18450938186281,
+   "two_port": 68.14373134998303,
+   "cmt_with_drive_coil": 68.39460126899839,
+   "touchstone": "revision/PI_grid14.s2p"
+  },
+  "dual_cmt": 71.18450938186281,
+  "dual_two_port": 68.14373134998303
+ },
+ {
+  "tag": "coil02",
+  "group": "coil",
+  "position_m": [
+   0.0,
+   1.2,
+   0.8
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.0011017893237680798,
+    -0.24373073600448736,
+    0.9698423141866913
+   ],
+   "cmt": 66.26112866099008,
+   "two_port": 65.20506159754143,
+   "cmt_with_drive_coil": 65.20671691846354,
+   "touchstone": "revision/SH_coil02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.9999933782617308,
+    -0.001106581354024894,
+    0.003466830021500984
+   ],
+   "cmt": 33.30731874641763,
+   "two_port": 32.40821511331606,
+   "cmt_with_drive_coil": 32.83928131583907,
+   "touchstone": "revision/PI_coil02.s2p"
+  },
+  "dual_cmt": 66.26112866099008,
+  "dual_two_port": 65.20506159754143
+ },
+ {
+  "tag": "coil04",
+  "group": "coil",
+  "position_m": [
+   1.7,
+   1.7,
+   0.6
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.6226626091353289,
+    0.6247563241335308,
+    -0.4711377830740632
+   ],
+   "cmt": 28.209231172453315,
+   "two_port": 27.022068982448914,
+   "cmt_with_drive_coil": 28.042933432815413,
+   "touchstone": "revision/SH_coil04.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.7010855223112973,
+    0.701507108829077,
+    0.12793305541479566
+   ],
+   "cmt": 68.81889204170578,
+   "two_port": 66.52840656522798,
+   "cmt_with_drive_coil": 66.33429033672977,
+   "touchstone": "revision/PI_coil04.s2p"
+  },
+  "dual_cmt": 68.81889204170578,
+  "dual_two_port": 66.52840656522798
+ },
+ {
+  "tag": "sym01",
+  "group": "sym",
+  "position_m": [
+   -1.5,
+   -0.1,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.005086717543371787,
+    0.003681691346781571,
+    0.9999802850323908
+   ],
+   "cmt": 48.235277082458786,
+   "two_port": 47.2291864766528,
+   "cmt_with_drive_coil": 47.781983449354435,
+   "touchstone": "revision/SH_sym01.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.06361627578100826,
+    0.9979744183315955,
+    0.000172659979318139
+   ],
+   "cmt": 48.04696447887391,
+   "two_port": 47.33959651974337,
+   "cmt_with_drive_coil": 47.09406042422677,
+   "touchstone": "revision/PI_sym01.s2p"
+  },
+  "dual_cmt": 48.235277082458786,
+  "dual_two_port": 47.33959651974337
+ },
+ {
+  "tag": "sym02",
+  "group": "sym",
+  "position_m": [
+   0.1,
+   1.5,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.000409980771776431,
+    0.0023853666723417798,
+    0.9999970709665128
+   ],
+   "cmt": 48.269726308026094,
+   "two_port": 47.248694778574134,
+   "cmt_with_drive_coil": 47.81570870970544,
+   "touchstone": "revision/SH_sym02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.9977620586436482,
+    0.06682091718980802,
+    -0.0024164761744926667
+   ],
+   "cmt": 48.30983426687327,
+   "two_port": 46.9658655830988,
+   "cmt_with_drive_coil": 47.34538338839607,
+   "touchstone": "revision/PI_sym02.s2p"
+  },
+  "dual_cmt": 48.30983426687327,
+  "dual_two_port": 47.248694778574134
+ },
+ {
+  "tag": "extmin01",
+  "group": "extmin",
+  "position_m": [
+   2.3,
+   2.3,
+   1.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.0013876166669749034,
+    -0.007486165299067956,
+    0.9999710155044995
+   ],
+   "cmt": 14.333105694621109,
+   "two_port": 14.080564965252682,
+   "cmt_with_drive_coil": 14.26983955049786,
+   "touchstone": "revision/SH_extmin01.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.5558407197749572,
+    0.5512564345905514,
+    0.6222197662904726
+   ],
+   "cmt": 47.53428609654281,
+   "two_port": 46.25093761484618,
+   "cmt_with_drive_coil": 46.60353626103774,
+   "touchstone": "revision/PI_extmin01.s2p"
+  },
+  "dual_cmt": 47.53428609654281,
+  "dual_two_port": 46.25093761484618
+ },
+ {
+  "tag": "extmin02",
+  "group": "extmin",
+  "position_m": [
+   2.3,
+   2.3,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.310243209746402,
+    0.3057398451232024,
+    0.9001512639052894
+   ],
+   "cmt": 5.663764497530632,
+   "two_port": 5.64285033505877,
+   "cmt_with_drive_coil": 5.6427669788267565,
+   "touchstone": "revision/SH_extmin02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.6881214345325696,
+    0.6864417411373331,
+    0.2351310854846392
+   ],
+   "cmt": 51.76223891631039,
+   "two_port": 50.7532167456296,
+   "cmt_with_drive_coil": 50.63339740823922,
+   "touchstone": "revision/PI_extmin02.s2p"
+  },
+  "dual_cmt": 51.76223891631039,
+  "dual_two_port": 50.7532167456296
+ },
+ {
+  "tag": "extmin03",
+  "group": "extmin",
+  "position_m": [
+   2.3,
+   2.3,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.01056119296285549,
+    0.003371657199110133,
+    0.999938544677088
+   ],
+   "cmt": 2.25110480769386
+  },
+  "PI": {
+   "receiver_normal": [
+    0.7095275125032477,
+    0.7046753663473985,
+    -0.0018267632888973291
+   ],
+   "cmt": 52.552695497513405,
+   "two_port": 51.2809408689605,
+   "cmt_with_drive_coil": 51.38259701488759,
+   "touchstone": "revision/PI_extmin03.s2p"
+  },
+  "dual_cmt": 52.552695497513405,
+  "dual_two_port": 51.2809408689605
+ },
+ {
+  "tag": "ext01",
+  "group": "ext",
+  "position_m": [
+   2.3,
+   0.0,
+   0.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    -0.005956890423232914,
+    -0.0058311238308242025,
+    0.9999652561221088
+   ],
+   "cmt": 29.83097765568169,
+   "two_port": 28.432277582659367,
+   "cmt_with_drive_coil": 29.648833571746792,
+   "touchstone": "revision/SH_ext01.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    -0.0014153300689258225,
+    0.9999977210071045,
+    0.001598380866275046
+   ],
+   "cmt": 57.86058938559624,
+   "two_port": 55.774354442004935,
+   "cmt_with_drive_coil": 56.371476490468396,
+   "touchstone": "revision/PI_ext01.s2p"
+  },
+  "dual_cmt": 57.86058938559624,
+  "dual_two_port": 55.774354442004935
+ },
+ {
+  "tag": "ext02",
+  "group": "ext",
+  "position_m": [
+   2.3,
+   0.0,
+   1.0
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.7488695058604621,
+    0.005556817370457795,
+    -0.6626941866147755
+   ],
+   "cmt": 7.919148682089497,
+   "two_port": 7.123603494562484,
+   "cmt_with_drive_coil": 7.888434223245692,
+   "touchstone": "revision/SH_ext02.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.00021156865515233376,
+    0.9999999670303413,
+    0.00014552670046497955
+   ],
+   "cmt": 57.922766030816355,
+   "two_port": 55.72501608614684,
+   "cmt_with_drive_coil": 56.42942716076333,
+   "touchstone": "revision/PI_ext02.s2p"
+  },
+  "dual_cmt": 57.922766030816355,
+  "dual_two_port": 55.72501608614684
+ },
+ {
+  "tag": "ext03",
+  "group": "ext",
+  "position_m": [
+   2.3,
+   1.2,
+   0.5
+  ],
+  "in_validation_set": true,
+  "SH": {
+   "receiver_normal": [
+    0.2971086139106296,
+    0.7441814980685417,
+    -0.5982644644908848
+   ],
+   "cmt": 15.735853558960105,
+   "two_port": 14.715820639349353,
+   "cmt_with_drive_coil": 15.664383879308563,
+   "touchstone": "revision/SH_ext03.s2p"
+  },
+  "PI": {
+   "receiver_normal": [
+    0.20495637823502252,
+    0.9772542813501813,
+    0.054469740255698076
+   ],
+   "cmt": 72.30616570970223,
+   "two_port": 69.51509149084822,
+   "cmt_with_drive_coil": 69.3557845048307,
+   "touchstone": "revision/PI_ext03.s2p"
+  },
+  "dual_cmt": 72.30616570970223,
+  "dual_two_port": 69.51509149084822
+ }
+]

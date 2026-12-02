@@ -1,0 +1,190 @@
+{
+ "ref": {
+  "case": "baseline",
+  "pooled_min_p10_median": [
+   47.0984,
+   54.1305,
+   61.5665
+  ],
+  "each_realization": [
+   [
+    47.0984,
+    54.1305,
+    61.5665
+   ]
+  ]
+ },
+ "tol01": {
+  "case": "capacitance error per slot +-1%",
+  "pooled_min_p10_median": [
+   46.4408,
+   54.0809,
+   61.5154
+  ],
+  "each_realization": [
+   [
+    46.4408,
+    54.0809,
+    61.5154
+   ]
+  ]
+ },
+ "tol02": {
+  "case": "capacitance error per slot +-2%",
+  "pooled_min_p10_median": [
+   45.2876,
+   53.9072,
+   61.3951
+  ],
+  "each_realization": [
+   [
+    45.2876,
+    53.9072,
+    61.3951
+   ]
+  ]
+ },
+ "tol05": {
+  "case": "capacitance error per slot +-5%",
+  "pooled_min_p10_median": [
+   35.9164,
+   52.6787,
+   60.9639
+  ],
+  "each_realization": [
+   [
+    40.2972,
+    52.8427,
+    60.6259
+   ],
+   [
+    35.9164,
+    51.9076,
+    60.7961
+   ],
+   [
+    40.5039,
+    53.2596,
+    61.4705
+   ]
+  ]
+ },
+ "cshift05": {
+  "case": "all capacitances +5%",
+  "pooled_min_p10_median": [
+   46.7337,
+   53.7818,
+   61.249
+  ],
+  "each_realization": [
+   [
+    46.7337,
+    53.7818,
+    61.249
+   ]
+  ]
+ },
+ "phantom": {
+  "case": "human-body phantom (four positions)",
+  "pooled_min_p10_median": [
+   46.4763,
+   54.0428,
+   61.5125
+  ],
+  "each_realization": [
+   [
+    46.5739,
+    54.0955,
+    61.5587
+   ],
+   [
+    47.0331,
+    54.0839,
+    61.5533
+   ],
+   [
+    46.4763,
+    53.93,
+    61.4197
+   ],
+   [
+    47.073,
+    54.0633,
+    61.5541
+   ]
+  ]
+ },
+ "ctrl": {
+  "case": "dimensional errors: none (parameterized model)",
+  "pooled_min_p10_median": [
+   47.2359,
+   54.346,
+   61.7582
+  ],
+  "each_realization": [
+   [
+    47.2359,
+    54.346,
+    61.7582
+   ]
+  ]
+ },
+ "d10": {
+  "case": "dimensional errors +-10 mm",
+  "pooled_min_p10_median": [
+   46.5824,
+   54.3092,
+   61.7287
+  ],
+  "each_realization": [
+   [
+    46.6245,
+    54.3261,
+    61.7564
+   ],
+   [
+    46.5824,
+    54.3196,
+    61.7422
+   ],
+   [
+    46.685,
+    54.29,
+    61.6884
+   ]
+  ]
+ },
+ "d30": {
+  "case": "dimensional errors +-30 mm",
+  "pooled_min_p10_median": [
+   44.1459,
+   53.9819,
+   61.5646
+  ],
+  "each_realization": [
+   [
+    44.555,
+    54.1143,
+    61.655
+   ],
+   [
+    44.3321,
+    54.0578,
+    61.5916
+   ],
+   [
+    44.1459,
+    53.8295,
+    61.4179
+   ]
+  ]
+ },
+ "cabinet": {
+  "case": "metal cabinet, 0.3 m clearance",
+  "pooled_min_p10_median": [
+   46.93185266780714,
+   54.25933646322622,
+   61.744685520943
+  ]
+ }
+}

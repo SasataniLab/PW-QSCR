@@ -1,0 +1,32 @@
+{
+ "reference_level_W": {
+  "whole_body": {
+   "min": 2.2281312416792494,
+   "p10": 3.353387377464374,
+   "median": 5.65112757735795
+  },
+  "local": {
+   "min": 1.6776695345402661,
+   "p10": 2.5195162686694297,
+   "median": 3.91405923204516
+  }
+ },
+ "basic_restriction_W": {
+  "room centre": {
+   "whole_body_SAR": 1042.3502617913764,
+   "SAR_10g": 14252.917913018464
+  },
+  "1 m from the centre": {
+   "whole_body_SAR": 1013.8485008915936,
+   "SAR_10g": 7931.535502427621
+  },
+  "above a floor capacitor slot": {
+   "whole_body_SAR": 374.30164809517066,
+   "SAR_10g": 2177.1644271781556
+  },
+  "near a wall": {
+   "whole_body_SAR": 686.1251345349071,
+   "SAR_10g": 4684.263403681136
+  }
+ }
+}
